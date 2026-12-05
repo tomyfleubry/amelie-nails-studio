@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f1">
+  <meta name="description" content="Amelie Nails Studio en Doral, Miami. Explorá sus diseños de uñas y consultá disponibilidad por Instagram.">
+  <meta property="og:title" content="Amelie Nails Studio · Doral, Miami">
+  <meta property="og:description" content="Manicuras, extensiones y nail art de Amelie en Doral, Miami.">
+  <meta property="og:type" content="website">
+  <title>Amelie Nails Studio · Doral, Miami</title>
+  <link rel="icon" href="assets/icon.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..700&amp;family=Gloock&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=galeria">
+  <link rel="stylesheet" href="nail-studio.css?v=esmaltes-foto">
+  <script src="site.js?v=tipografia" defer></script>
+  <script type="module" src="nail-studio.js?v=esmaltes-foto"></script>
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+  <header class="page-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#inicio" aria-label="Amelie Nails Studio, inicio">
+        <span class="wordmark-name">Amelie</span>
+        <span class="wordmark-detail">Nails Studio</span>
+      </a>
+      <nav class="main-nav" aria-label="Principal">
+        <a href="#trabajos">Trabajos</a>
+        <a href="#disenar">Diseñá tus uñas</a>
+      </nav>
+      <a class="button button-outline header-action" href="https://www.instagram.com/amelienailstudioo/" target="_blank" rel="noopener noreferrer">Consultar cita</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero-sequence" aria-labelledby="hero-title">
+      <div class="hero">
+        <figure class="hero-photo">
+          <div class="hero-image-frame">
+            <img src="assets/hero-copa.jpg" width="2048" height="1360" fetchpriority="high" alt="Mano con uñas almendradas verde perlado sosteniendo una copa en una terraza costera">
+            <img class="hero-liquid-retouch" src="assets/copa-retoque.png?v=copa-continua" width="696" height="303" alt="" aria-hidden="true">
+            <video class="hero-effervescence" data-src="assets/efervescencia-real.mp4" width="2048" height="1360" preload="none" muted loop playsinline aria-hidden="true"></video>
+          </div>
+        </figure>
+        <div class="shell hero-layout">
+          <div class="hero-copy">
+            <p class="location"><span class="location-line" aria-hidden="true"></span> Doral, Miami</p>
+            <h1 id="hero-title">Amelie <span>Nails Studio</span></h1>
+            <p class="hero-description">Manicuras, extensiones y nail art.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://www.instagram.com/amelienailstudioo/" target="_blank" rel="noopener noreferrer">Consultar cita</a>
+              <a class="text-link" href="#trabajos">Ver trabajos</a>
+            </div>
+          </div>
+        </div>
+        <p class="hero-caption">Builder Gel · Verde perlado</p>
+      </div>
+    </section>
+
+    <section class="shell work section-space" id="trabajos" aria-labelledby="work-title">
+      <div class="section-heading reveal">
+        <div>
+          <h2 id="work-title">Trabajos de Amelie</h2>
+          <p>Una selección de diseños del estudio.</p>
+        </div>
+        <div class="filters" aria-label="Filtrar diseños" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Todos</button>
+          <button type="button" data-filter="french" aria-pressed="false">French</button>
+          <button type="button" data-filter="brillo" aria-pressed="false">Perlados</button>
+          <button type="button" data-filter="color" aria-pressed="false">Color</button>
+        </div>
+      </div>
+      <p class="sr-only" id="gallery-status" role="status"></p>
+      <div class="gallery reveal">
+        <figure class="work-card" data-category="french">
+          <a class="work-image" href="assets/french-bordo.jpg" aria-label="Ampliar French bordó floral">
+            <img src="assets/french-bordo.jpg" width="1051" height="1200" loading="lazy" decoding="async" alt="Manos cruzadas con uñas bordó, puntas blancas y detalles florales dibujados">
+          </a>
+          <figcaption><span>French bordó floral</span><span>Diseño floral</span></figcaption>
+        </figure>
+        <figure class="work-card work-card-offset" data-category="brillo">
+          <a class="work-image" href="assets/verde-perlado.jpg" aria-label="Ampliar Verde perlado">
+            <img src="assets/verde-perlado.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="Dos manos con uñas almendradas verde salvia y reflejos plateados">
+          </a>
+          <figcaption><span>Verde perlado</span><span>Builder Gel</span></figcaption>
+        </figure>
+        <figure class="work-card" data-category="brillo">
+          <a class="work-image" href="assets/chrome-rosado.jpg" aria-label="Ampliar Chrome rosado">
+            <img src="assets/chrome-rosado.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Uñas cortas con acabado rosado perlado y un anillo dorado">
+          </a>
+          <figcaption><span>Chrome rosado</span><span>Nivelación</span></figcaption>
+        </figure>
+        <figure class="work-card" data-category="color">
+          <a class="work-image" href="assets/rojo-vino.jpg" aria-label="Ampliar Rojo vino">
+            <img src="assets/rojo-vino.jpg" width="1160" height="1200" loading="lazy" decoding="async" alt="Una mano mostrando uñas largas de color vino brillante">
+          </a>
+          <figcaption><span>Rojo vino</span><span>Dual System</span></figcaption>
+        </figure>
+        <figure class="work-card work-card-offset" data-category="french">
+          <a class="work-image" href="assets/french-puntitos.jpg" aria-label="Ampliar French con puntitos">
+            <img src="assets/french-puntitos.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Uñas rosadas y blancas con puntitos sobre una tela clara">
+          </a>
+          <figcaption><span>French con puntitos</span><span>Soft Gel</span></figcaption>
+        </figure>
+        <figure class="work-card" data-category="color">
+          <a class="work-image" href="assets/tonos-cafe.jpg" aria-label="Ampliar Tonos café">
+            <img src="assets/tonos-cafe.jpg" width="960" height="912" loading="lazy" decoding="async" alt="Manos con uñas cortas en tonos café y marrón oscuro">
+          </a>
+          <figcaption><span>Tonos café</span><span>Builder Gel</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="nail-studio" id="disenar" aria-labelledby="studio-title" data-nail-studio>
+      <div class="shell section-space">
+        <div class="section-heading studio-heading">
+          <div>
+            <h2 id="studio-title">Diseñá tus uñas</h2>
+            <p>Probá colores, formas y nail art sobre la foto.</p>
+          </div>
+        </div>
+        <div class="studio-workspace">
+          <figure class="studio-preview">
+            <div class="studio-stage">
+              <img class="studio-photo" src="assets/diseno-libre.webp" width="1600" height="2134" loading="lazy" alt="Dos manos con ocho uñas almendradas bordó con puntitos marfil">
+              <canvas class="studio-canvas" width="1600" height="1070" aria-label="Vista previa de las uñas que estás diseñando" role="img" hidden></canvas>
+            </div>
+            <figcaption class="studio-preview-footer" hidden>
+              <label class="studio-scope">
+                <span>Editar</span>
+                <select class="studio-field" data-studio-scope>
+                  <option value="all">Todas las uñas</option>
+                  <optgroup label="Foto, lado izquierdo">
+                    <option value="0">Izquierda · 1</option>
+                    <option value="1">Izquierda · 2</option>
+                    <option value="2">Izquierda · 3</option>
+                    <option value="3">Izquierda · 4</option>
+                  </optgroup>
+                  <optgroup label="Foto, lado derecho">
+                    <option value="4">Derecha · 1</option>
+                    <option value="5">Derecha · 2</option>
+                    <option value="6">Derecha · 3</option>
+                    <option value="7">Derecha · 4</option>
+                  </optgroup>
+                </select>
+              </label>
+              <div class="studio-history">
+                <button type="button" class="studio-text-button" data-studio-undo disabled>Deshacer</button>
+                <button type="button" class="studio-text-button" data-studio-reset disabled>Reiniciar</button>
+              </div>
+            </figcaption>
+          </figure>
+          <div class="studio-tools" hidden>
+            <div class="studio-tabs" role="tablist" aria-label="Herramientas de diseño">
+              <button type="button" role="tab" id="studio-color-tab" aria-selected="true" aria-controls="studio-color">Color</button>
+              <button type="button" role="tab" id="studio-shape-tab" aria-selected="false" aria-controls="studio-shape" tabindex="-1">Forma</button>
+              <button type="button" role="tab" id="studio-gem-tab" aria-selected="false" aria-controls="studio-gem" tabindex="-1">Perlitas</button>
+              <button type="button" role="tab" id="studio-brush-tab" aria-selected="false" aria-controls="studio-brush" tabindex="-1">Pincel</button>
+              <button type="button" role="tab" id="studio-letters-tab" aria-selected="false" aria-controls="studio-letters" tabindex="-1">Letras</button>
+            </div>
+            <div class="studio-panel" id="studio-color" role="tabpanel" aria-labelledby="studio-color-tab">
+              <p class="studio-help">Tocá una uña y elegí un color, o pintalas todas juntas.</p>
+              <div class="studio-swatches" role="group" aria-label="Colores de esmalte"></div>
+              <p class="studio-current" data-current-polish>Foto original</p>
+            </div>
+            <div class="studio-panel" id="studio-shape" role="tabpanel" aria-labelledby="studio-shape-tab" hidden>
+              <p class="studio-help">Elegí la forma de la punta.</p>
+              <div class="studio-shapes" role="group" aria-label="Formas de uñas"></div>
+            </div>
+            <div class="studio-panel" id="studio-gem" role="tabpanel" aria-labelledby="studio-gem-tab" hidden>
+              <p class="studio-help">Elegí una perlita y tocá la uña donde la quieras poner.</p>
+              <div class="studio-gems" role="group" aria-label="Tipos de perlitas"></div>
+              <div class="studio-options">
+                <label class="studio-range">
+                  <span>Tamaño</span>
+                  <input type="range" min="6" max="26" value="11" data-gem-size>
+                </label>
+                <button type="button" class="studio-action" data-place-gem>Colocar al centro</button>
+              </div>
+            </div>
+            <div class="studio-panel" id="studio-brush" role="tabpanel" aria-labelledby="studio-brush-tab" hidden>
+              <p class="studio-help">Dibujá directamente sobre la uña con el mouse o el dedo.</p>
+              <div class="studio-options">
+                <label class="studio-color-field">
+                  <input type="color" value="#fff5e6" data-brush-color>
+                  <span>Color del pincel</span>
+                </label>
+                <label class="studio-range">
+                  <span>Grosor</span>
+                  <input type="range" min="1" max="20" value="6" data-brush-size>
+                </label>
+              </div>
+            </div>
+            <div class="studio-panel" id="studio-letters" role="tabpanel" aria-labelledby="studio-letters-tab" hidden>
+              <p class="studio-help">Escribí una inicial o palabra corta y tocá una uña para ponerla.</p>
+              <div class="studio-letter-fields">
+                <label class="studio-input">
+                  <span>Texto</span>
+                  <input class="studio-field" type="text" maxlength="12" placeholder="Ej. Amelie" data-letter-text>
+                </label>
+                <label class="studio-input">
+                  <span>Estilo</span>
+                  <select class="studio-field" data-letter-style>
+                    <option value="editorial">Editorial</option>
+                    <option value="simple">Simple</option>
+                    <option value="cursiva">Cursiva</option>
+                  </select>
+                </label>
+              </div>
+              <div class="studio-options">
+                <label class="studio-color-field">
+                  <input type="color" value="#fff5e6" data-letter-color>
+                  <span>Color</span>
+                </label>
+                <label class="studio-range">
+                  <span>Tamaño</span>
+                  <input type="range" min="16" max="53" value="32" data-letter-size>
+                </label>
+              </div>
+              <button type="button" class="studio-action" data-place-letter disabled>Colocar al centro</button>
+            </div>
+          </div>
+          <p class="sr-only" data-studio-status role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#inicio" aria-label="Amelie Nails Studio, inicio"><span class="wordmark-name">Amelie</span><span class="wordmark-detail">Nails Studio</span></a>
+      <p>Doral, Miami, Florida</p>
+      <a href="https://www.instagram.com/amelienailstudioo/" target="_blank" rel="noopener noreferrer">@amelienailstudioo</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-content">
+      <form method="dialog"><button class="lightbox-close" type="submit" aria-label="Cerrar foto" autofocus>×</button></form>
+      <img class="lightbox-photo" alt="">
+      <div class="lightbox-caption">
+        <button type="button" class="lightbox-prev" aria-label="Foto anterior">Anterior</button>
+        <p id="lightbox-caption" aria-live="polite"></p>
+        <button type="button" class="lightbox-next" aria-label="Foto siguiente">Siguiente</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
