@@ -45,22 +45,43 @@ if (typeof lightbox.showModal === "function") {
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const wideScreen = window.matchMedia("(min-width: 42.01rem)");
-const bubbleVideo = hero.querySelector(".hero-effervescence");
+const heroVideo = hero.querySelector(".hero-video");
 
-function updateBubblePlayback() {
-  if (reduceMotion.matches) {
-    bubbleVideo.pause();
-    return;
+if (heroVideo) {
+  const canObserve = "IntersectionObserver" in window;
+  let inView = !canObserve;
+
+  function syncHeroVideo() {
+    if (!inView || document.hidden || reduceMotion.matches) {
+      heroVideo.pause();
+      if (reduceMotion.matches) heroVideo.classList.remove("is-playing");
+      return;
+    }
+
+    if (!heroVideo.hasAttribute("src")) {
+      heroVideo.muted = true;
+      heroVideo.src = heroVideo.dataset.src;
+    }
+    heroVideo.play().catch(() => {});
   }
 
-  if (!bubbleVideo.hasAttribute("src")) bubbleVideo.src = bubbleVideo.dataset.src;
-  bubbleVideo.play().catch(() => bubbleVideo.classList.remove("has-frame"));
-}
+  heroVideo.addEventListener("playing", () => {
+    heroVideo.classList.toggle("is-playing", !reduceMotion.matches);
+  });
+  heroVideo.addEventListener("error", () => heroVideo.classList.remove("is-playing"));
+  document.addEventListener("visibilitychange", syncHeroVideo);
+  reduceMotion.addEventListener("change", syncHeroVideo);
 
-bubbleVideo.addEventListener("playing", () => bubbleVideo.classList.add("has-frame"));
-bubbleVideo.addEventListener("error", () => bubbleVideo.classList.remove("has-frame"));
-reduceMotion.addEventListener("change", updateBubblePlayback);
-updateBubblePlayback();
+  if (canObserve) {
+    const heroObserver = new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      syncHeroVideo();
+    });
+    heroObserver.observe(hero);
+  } else {
+    syncHeroVideo();
+  }
+}
 
 if (!reduceMotion.matches && "IntersectionObserver" in window) {
   const reveals = document.querySelectorAll(".reveal");

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7f1">
+  <meta name="theme-color" content="#f9f3ef">
   <meta name="description" content="Amelie Nails Studio en Doral, Miami. Explorá sus diseños de uñas y consultá disponibilidad por Instagram.">
   <meta property="og:title" content="Amelie Nails Studio · Doral, Miami">
   <meta property="og:description" content="Manicuras, extensiones y nail art de Amelie en Doral, Miami.">
@@ -13,24 +13,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..700&amp;family=Gloock&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=paleta">
-  <link rel="stylesheet" href="nail-studio.css?v=paleta">
-  <script src="site.js?v=paleta" defer></script>
-  <script type="module" src="nail-studio.js?v=paleta"></script>
+  <link rel="stylesheet" href="styles.css?v=galeria-coherente">
+  <link rel="stylesheet" href="nail-studio.css?v=amelie-crema">
+  <script src="site.js?v=galeria-coherente" defer></script>
+  <script src="nail-color-photos.js?v=paleta-local" defer></script>
+  <script src="nail-studio.js?v=paleta-local" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inicio">Saltar al contenido</a>
   <header class="page-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="#inicio" aria-label="Amelie Nails Studio, inicio">
-        <span class="wordmark-name">Amelie</span>
-        <span class="wordmark-detail">Nails Studio</span>
+      <a class="header-logo" href="#inicio" aria-label="Amelie Nails Studio, inicio">
+        <img src="assets/logo-instagram.jpg" width="1080" height="1080" alt="">
       </a>
       <nav class="main-nav" aria-label="Principal">
         <a href="#trabajos">Trabajos</a>
         <a href="#disenar">Probá colores</a>
       </nav>
-      <a class="button button-outline header-action" href="https://www.instagram.com/amelienailstudioo/" target="_blank" rel="noopener noreferrer">Consultar cita</a>
     </div>
   </header>
 
@@ -39,9 +38,8 @@
       <div class="hero">
         <figure class="hero-photo">
           <div class="hero-image-frame">
-            <img src="assets/hero-copa.jpg" width="2048" height="1360" fetchpriority="high" alt="Mano con uñas almendradas verde perlado sosteniendo una copa en una terraza costera">
-            <img class="hero-liquid-retouch" src="assets/copa-retoque.png?v=copa-continua" width="696" height="303" alt="" aria-hidden="true">
-            <video class="hero-effervescence" data-src="assets/efervescencia-real.mp4" width="2048" height="1360" preload="none" muted loop playsinline aria-hidden="true"></video>
+            <img src="assets/hero-cat-eye.jpg" width="2200" height="1460" fetchpriority="high" alt="Mano con uñas almendradas rosadas con efecto Cat Eye y Chrome, sosteniendo una copa de espumante frente al mar">
+            <video class="hero-video" data-src="assets/hero-cat-eye.mp4" width="2200" height="1460" preload="none" muted playsinline loop disablepictureinpicture aria-hidden="true"></video>
           </div>
         </figure>
         <div class="shell hero-layout">
@@ -55,54 +53,79 @@
             </div>
           </div>
         </div>
-        <p class="hero-caption">Builder Gel · Verde perlado</p>
+        <p class="hero-caption">Soft Gel · Cat Eye + Chrome</p>
       </div>
     </section>
 
     <section class="shell work section-space" id="trabajos" aria-labelledby="work-title">
       <div class="section-heading reveal">
-        <div>
-          <h2 id="work-title">Trabajos de Amelie</h2>
-          <p>Una selección de diseños del estudio.</p>
-        </div>
+        <h2 id="work-title">Trabajos de Amelie</h2>
       </div>
-      <div class="gallery reveal">
-        <figure class="work-card">
-          <a class="work-image" href="assets/french-bordo.jpg" aria-label="Ampliar French bordó floral">
-            <img src="assets/french-bordo.jpg" width="1051" height="1200" loading="lazy" decoding="async" alt="Manos cruzadas con uñas bordó, puntas blancas y detalles florales dibujados">
-          </a>
-          <figcaption><span>French bordó floral</span><span>Diseño floral</span></figcaption>
-        </figure>
-        <figure class="work-card work-card-offset">
-          <a class="work-image" href="assets/verde-perlado.jpg" aria-label="Ampliar Verde perlado">
-            <img src="assets/verde-perlado.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="Dos manos con uñas almendradas verde salvia y reflejos plateados">
-          </a>
-          <figcaption><span>Verde perlado</span><span>Builder Gel</span></figcaption>
-        </figure>
-        <figure class="work-card">
-          <a class="work-image" href="assets/chrome-rosado.jpg" aria-label="Ampliar Chrome rosado">
-            <img src="assets/chrome-rosado.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Uñas cortas con acabado rosado perlado y un anillo dorado">
-          </a>
-          <figcaption><span>Chrome rosado</span><span>Nivelación</span></figcaption>
-        </figure>
-        <figure class="work-card">
-          <a class="work-image" href="assets/rojo-vino.jpg" aria-label="Ampliar Rojo vino">
-            <img src="assets/rojo-vino.jpg" width="1160" height="1200" loading="lazy" decoding="async" alt="Una mano mostrando uñas largas de color vino brillante">
-          </a>
-          <figcaption><span>Rojo vino</span><span>Dual System</span></figcaption>
-        </figure>
-        <figure class="work-card work-card-offset">
-          <a class="work-image" href="assets/french-puntitos.jpg" aria-label="Ampliar French con puntitos">
-            <img src="assets/french-puntitos.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Uñas rosadas y blancas con puntitos sobre una tela clara">
-          </a>
-          <figcaption><span>French con puntitos</span><span>Soft Gel</span></figcaption>
-        </figure>
-        <figure class="work-card">
-          <a class="work-image" href="assets/tonos-cafe.jpg" aria-label="Ampliar Tonos café">
-            <img src="assets/tonos-cafe.jpg" width="960" height="912" loading="lazy" decoding="async" alt="Manos con uñas cortas en tonos café y marrón oscuro">
-          </a>
-          <figcaption><span>Tonos café</span><span>Builder Gel</span></figcaption>
-        </figure>
+      <div class="gallery work-grid reveal">
+        <div class="gallery-series">
+          <figure class="work-card">
+            <a class="work-image" href="assets/french-bordo.jpg" aria-label="Ampliar French bordó floral">
+              <img src="assets/french-bordo.jpg" width="1051" height="1200" loading="lazy" decoding="async" alt="Manos cruzadas con uñas bordó, puntas blancas y detalles florales dibujados">
+            </a>
+            <figcaption><span>French bordó floral</span><span>Diseño floral</span></figcaption>
+          </figure>
+          <figure class="work-card">
+            <a class="work-image" href="assets/cat-eye-rosado.jpg" aria-label="Ampliar Cat eye y chrome">
+              <img src="assets/cat-eye-rosado.jpg" width="2160" height="2880" loading="lazy" decoding="async" alt="Una mano con uñas almendradas y reflejos metálicos rosados sobre una tela clara">
+            </a>
+            <figcaption><span>Cat eye y chrome</span><span>Efecto perlado</span></figcaption>
+          </figure>
+          <figure class="work-card">
+            <a class="work-image" href="assets/verde-perlado.jpg" aria-label="Ampliar Verde perlado">
+              <img src="assets/verde-perlado.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="Dos manos con uñas almendradas verde salvia y reflejos plateados">
+            </a>
+            <figcaption><span>Verde perlado</span><span>Builder Gel</span></figcaption>
+          </figure>
+          <figure class="work-card">
+            <a class="work-image" href="assets/chrome-rosado.jpg" aria-label="Ampliar Chrome rosado">
+              <img src="assets/chrome-rosado.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Uñas cortas con acabado rosado perlado y un anillo dorado">
+            </a>
+            <figcaption><span>Chrome rosado</span><span>Nivelación</span></figcaption>
+          </figure>
+          <figure class="work-card">
+            <a class="work-image" href="assets/french-puntitos.jpg" aria-label="Ampliar French con puntitos">
+              <img src="assets/french-puntitos.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Uñas rosadas y blancas con puntitos sobre una tela clara">
+            </a>
+            <figcaption><span>French con puntitos</span><span>Soft Gel</span></figcaption>
+          </figure>
+        </div>
+        <div class="gallery-series">
+          <figure class="work-card">
+            <a class="work-image" href="assets/rojo-vino.jpg" aria-label="Ampliar Rojo vino">
+              <img src="assets/rojo-vino.jpg" width="1160" height="1200" loading="lazy" decoding="async" alt="Una mano mostrando uñas largas de color vino brillante">
+            </a>
+            <figcaption><span>Rojo vino</span><span>Dual System</span></figcaption>
+          </figure>
+          <figure class="work-card">
+            <a class="work-image" href="assets/tonos-cafe.jpg" aria-label="Ampliar Tonos café">
+              <img src="assets/tonos-cafe.jpg" width="960" height="912" loading="lazy" decoding="async" alt="Manos con uñas cortas en tonos café y marrón oscuro">
+            </a>
+            <figcaption><span>Tonos café</span><span>Builder Gel</span></figcaption>
+          </figure>
+          <figure class="work-card">
+            <a class="work-image" href="assets/rojo-intenso.jpg" aria-label="Ampliar Rojo intenso">
+              <img src="assets/rojo-intenso.jpg" width="2435" height="2746" loading="lazy" decoding="async" alt="Manos cruzadas con uñas almendradas de color rojo oscuro sobre una tela clara">
+            </a>
+            <figcaption><span>Rojo intenso</span><span>Dual System</span></figcaption>
+          </figure>
+          <figure class="work-card">
+            <a class="work-image" href="assets/french-vino.jpg" aria-label="Ampliar French vino">
+              <img src="assets/french-vino.jpg" width="3341" height="3575" loading="lazy" decoding="async" alt="Uñas almendradas de base rosa con puntas french de color vino">
+            </a>
+            <figcaption><span>French vino</span><span>Soft Gel</span></figcaption>
+          </figure>
+          <figure class="work-card">
+            <a class="work-image" href="assets/retro-nails.jpg" aria-label="Ampliar Retro Nails">
+              <img src="assets/retro-nails.jpg" width="1215" height="2160" loading="lazy" decoding="async" alt="Dos manos con uñas decoradas con motivos retro en blanco, rojo y negro">
+            </a>
+            <figcaption><span>Retro Nails</span><span>Nail art</span></figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 

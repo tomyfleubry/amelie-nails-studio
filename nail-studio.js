@@ -1,5 +1,3 @@
-import { createNailColorPhotos } from "./nail-color-photos.js?v=paleta";
-
 (() => {
   const studio = document.querySelector("[data-nail-studio]");
   const canvas = studio.querySelector(".studio-canvas");
@@ -106,8 +104,8 @@ import { createNailColorPhotos } from "./nail-color-photos.js?v=paleta";
     const active = hover >= 0 ? hover : (scope.matches(":focus-within") ? selectedNail : -1);
     if (active < 0) return;
     context.save();
-    context.strokeStyle = "#fffaf1";
-    context.shadowColor = "rgb(23 55 58 / .7)";
+    context.strokeStyle = "#fffcfa";
+    context.shadowColor = "rgb(44 35 28 / .7)";
     context.shadowBlur = 3;
     context.lineWidth = 2.2;
     context.stroke(nails[active].path);

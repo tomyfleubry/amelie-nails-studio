@@ -45,11 +45,11 @@ function createPatch(nail, canvasWidth, canvasHeight) {
   return { region, mask, tile, context: tile.getContext("2d"), source: null };
 }
 
-export function createNailColorPhotos(palette, canvas, onChange) {
+function createNailColorPhotos(palette, canvas, onChange) {
   const urls = new Map(palette.map(([name, color], index) => {
     const slug = name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
     const number = String(index + 1).padStart(2, "0");
-    return [color, new URL(`./assets/esmaltes/${number}-${slug}.webp`, import.meta.url).href];
+    return [color, new URL(`./assets/esmaltes/${number}-${slug}.webp`, document.baseURI).href];
   }));
   const frames = new Map();
   const patches = new WeakMap();
