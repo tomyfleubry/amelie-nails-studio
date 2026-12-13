@@ -1,30 +1,11 @@
-const filters = document.querySelector(".filters");
 const gallery = document.querySelector(".gallery");
 const workCards = Array.from(gallery.querySelectorAll(".work-card"));
-const galleryStatus = document.querySelector("#gallery-status");
 const lightbox = document.querySelector(".lightbox");
 const lightboxImage = lightbox.querySelector(".lightbox-photo");
 const lightboxCaption = document.querySelector("#lightbox-caption");
 const hero = document.querySelector(".hero");
 let activePhoto = null;
 let lastPhotoLink = null;
-
-filters.hidden = false;
-filters.addEventListener("click", (event) => {
-  const button = event.target.closest("button[data-filter]");
-  if (!button) return;
-
-  const category = button.dataset.filter;
-  gallery.classList.toggle("is-filtered", category !== "all");
-  for (const option of filters.querySelectorAll("button")) {
-    option.setAttribute("aria-pressed", String(option === button));
-  }
-  for (const card of workCards) {
-    card.hidden = category !== "all" && card.dataset.category !== category;
-  }
-  const visibleCount = workCards.filter((card) => !card.hidden).length;
-  galleryStatus.textContent = `${visibleCount} diseños visibles`;
-});
 
 function showPhoto(card) {
   activePhoto = card;
@@ -35,9 +16,8 @@ function showPhoto(card) {
 }
 
 function movePhoto(offset) {
-  const visibleCards = workCards.filter((card) => !card.hidden);
-  const position = visibleCards.indexOf(activePhoto);
-  showPhoto(visibleCards[(position + offset + visibleCards.length) % visibleCards.length]);
+  const position = workCards.indexOf(activePhoto);
+  showPhoto(workCards[(position + offset + workCards.length) % workCards.length]);
 }
 
 if (typeof lightbox.showModal === "function") {

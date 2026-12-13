@@ -1,4 +1,20 @@
-import { nailRegion } from "./nail-polish.js?v=esmaltes-foto";
+function nailPoint(nail, side, along) {
+  return [
+    nail.origin.x + nail.across.x * side + nail.up.x * along,
+    nail.origin.y + nail.across.y * side + nail.up.y * along,
+  ];
+}
+
+function nailRegion(nail, width, height) {
+  const corners = [-nail.width * 1.66, nail.width * 1.66].flatMap(side => (
+    [-.22, 1.52].map(along => nailPoint(nail, side, nail.length * along))
+  ));
+  const x = Math.max(0, Math.floor(Math.min(...corners.map(point => point[0]))));
+  const y = Math.max(0, Math.floor(Math.min(...corners.map(point => point[1]))));
+  const right = Math.min(width, Math.ceil(Math.max(...corners.map(point => point[0]))));
+  const bottom = Math.min(height, Math.ceil(Math.max(...corners.map(point => point[1]))));
+  return { x, y, width: right - x, height: bottom - y };
+}
 
 function previewTile(width, height) {
   const canvas = document.createElement("canvas");
@@ -12,7 +28,7 @@ function createPatch(nail, canvasWidth, canvasHeight) {
   const { width, height, x, y } = region;
   const mask = previewTile(width, height);
   const maskContext = mask.getContext("2d");
-  const outline = nail.paths.get("almond");
+  const outline = nail.path;
 
   // Blend outside the original cuticle and tip so the photographic nail stays intact.
   maskContext.translate(-x, -y);

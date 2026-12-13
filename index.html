@@ -13,10 +13,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..700&amp;family=Gloock&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=galeria">
-  <link rel="stylesheet" href="nail-studio.css?v=esmaltes-foto">
-  <script src="site.js?v=tipografia" defer></script>
-  <script type="module" src="nail-studio.js?v=esmaltes-foto"></script>
+  <link rel="stylesheet" href="styles.css?v=paleta">
+  <link rel="stylesheet" href="nail-studio.css?v=paleta">
+  <script src="site.js?v=paleta" defer></script>
+  <script type="module" src="nail-studio.js?v=paleta"></script>
 </head>
 <body>
   <a class="skip-link" href="#inicio">Saltar al contenido</a>
@@ -28,7 +28,7 @@
       </a>
       <nav class="main-nav" aria-label="Principal">
         <a href="#trabajos">Trabajos</a>
-        <a href="#disenar">Diseñá tus uñas</a>
+        <a href="#disenar">Probá colores</a>
       </nav>
       <a class="button button-outline header-action" href="https://www.instagram.com/amelienailstudioo/" target="_blank" rel="noopener noreferrer">Consultar cita</a>
     </div>
@@ -65,46 +65,39 @@
           <h2 id="work-title">Trabajos de Amelie</h2>
           <p>Una selección de diseños del estudio.</p>
         </div>
-        <div class="filters" aria-label="Filtrar diseños" hidden>
-          <button type="button" data-filter="all" aria-pressed="true">Todos</button>
-          <button type="button" data-filter="french" aria-pressed="false">French</button>
-          <button type="button" data-filter="brillo" aria-pressed="false">Perlados</button>
-          <button type="button" data-filter="color" aria-pressed="false">Color</button>
-        </div>
       </div>
-      <p class="sr-only" id="gallery-status" role="status"></p>
       <div class="gallery reveal">
-        <figure class="work-card" data-category="french">
+        <figure class="work-card">
           <a class="work-image" href="assets/french-bordo.jpg" aria-label="Ampliar French bordó floral">
             <img src="assets/french-bordo.jpg" width="1051" height="1200" loading="lazy" decoding="async" alt="Manos cruzadas con uñas bordó, puntas blancas y detalles florales dibujados">
           </a>
           <figcaption><span>French bordó floral</span><span>Diseño floral</span></figcaption>
         </figure>
-        <figure class="work-card work-card-offset" data-category="brillo">
+        <figure class="work-card work-card-offset">
           <a class="work-image" href="assets/verde-perlado.jpg" aria-label="Ampliar Verde perlado">
             <img src="assets/verde-perlado.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="Dos manos con uñas almendradas verde salvia y reflejos plateados">
           </a>
           <figcaption><span>Verde perlado</span><span>Builder Gel</span></figcaption>
         </figure>
-        <figure class="work-card" data-category="brillo">
+        <figure class="work-card">
           <a class="work-image" href="assets/chrome-rosado.jpg" aria-label="Ampliar Chrome rosado">
             <img src="assets/chrome-rosado.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Uñas cortas con acabado rosado perlado y un anillo dorado">
           </a>
           <figcaption><span>Chrome rosado</span><span>Nivelación</span></figcaption>
         </figure>
-        <figure class="work-card" data-category="color">
+        <figure class="work-card">
           <a class="work-image" href="assets/rojo-vino.jpg" aria-label="Ampliar Rojo vino">
             <img src="assets/rojo-vino.jpg" width="1160" height="1200" loading="lazy" decoding="async" alt="Una mano mostrando uñas largas de color vino brillante">
           </a>
           <figcaption><span>Rojo vino</span><span>Dual System</span></figcaption>
         </figure>
-        <figure class="work-card work-card-offset" data-category="french">
+        <figure class="work-card work-card-offset">
           <a class="work-image" href="assets/french-puntitos.jpg" aria-label="Ampliar French con puntitos">
             <img src="assets/french-puntitos.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Uñas rosadas y blancas con puntitos sobre una tela clara">
           </a>
           <figcaption><span>French con puntitos</span><span>Soft Gel</span></figcaption>
         </figure>
-        <figure class="work-card" data-category="color">
+        <figure class="work-card">
           <a class="work-image" href="assets/tonos-cafe.jpg" aria-label="Ampliar Tonos café">
             <img src="assets/tonos-cafe.jpg" width="960" height="912" loading="lazy" decoding="async" alt="Manos con uñas cortas en tonos café y marrón oscuro">
           </a>
@@ -117,112 +110,55 @@
       <div class="shell section-space">
         <div class="section-heading studio-heading">
           <div>
-            <h2 id="studio-title">Diseñá tus uñas</h2>
-            <p>Probá colores, formas y nail art sobre la foto.</p>
+            <h2 id="studio-title">Elegí tu color</h2>
           </div>
         </div>
         <div class="studio-workspace">
           <figure class="studio-preview">
             <div class="studio-stage">
-              <img class="studio-photo" src="assets/diseno-libre.webp" width="1600" height="2134" loading="lazy" alt="Dos manos con ocho uñas almendradas bordó con puntitos marfil">
-              <canvas class="studio-canvas" width="1600" height="1070" aria-label="Vista previa de las uñas que estás diseñando" role="img" hidden></canvas>
+              <img class="studio-photo" src="assets/esmaltes/01-porcelana.webp" width="1086" height="726" loading="lazy" alt="Dos manos con uñas almendradas en esmalte Porcelana">
+              <canvas class="studio-canvas" width="1600" height="1070" aria-label="Vista previa del esmalte en las uñas" role="img" hidden></canvas>
             </div>
             <figcaption class="studio-preview-footer" hidden>
-              <label class="studio-scope">
-                <span>Editar</span>
-                <select class="studio-field" data-studio-scope>
-                  <option value="all">Todas las uñas</option>
-                  <optgroup label="Foto, lado izquierdo">
-                    <option value="0">Izquierda · 1</option>
-                    <option value="1">Izquierda · 2</option>
-                    <option value="2">Izquierda · 3</option>
-                    <option value="3">Izquierda · 4</option>
-                  </optgroup>
-                  <optgroup label="Foto, lado derecho">
-                    <option value="4">Derecha · 1</option>
-                    <option value="5">Derecha · 2</option>
-                    <option value="6">Derecha · 3</option>
-                    <option value="7">Derecha · 4</option>
-                  </optgroup>
-                </select>
-              </label>
+              <div class="studio-scope">
+                <span id="studio-scope-label">Aplicar a</span>
+                <details class="studio-scope-disclosure" data-studio-scope>
+                  <summary aria-labelledby="studio-scope-label studio-scope-selection">
+                    <span id="studio-scope-selection">Todas las uñas</span>
+                  </summary>
+                  <div class="studio-scope-menu">
+                    <button class="studio-scope-all" type="button" data-nail-scope="-1" aria-pressed="true">Todas las uñas</button>
+                    <div class="studio-scope-group" role="group" aria-label="Lado izquierdo de la foto">
+                      <span>Izquierda</span>
+                      <div class="studio-scope-options">
+                        <button type="button" data-nail-scope="0" aria-label="Izquierda, uña 1" aria-pressed="false">1</button>
+                        <button type="button" data-nail-scope="1" aria-label="Izquierda, uña 2" aria-pressed="false">2</button>
+                        <button type="button" data-nail-scope="2" aria-label="Izquierda, uña 3" aria-pressed="false">3</button>
+                        <button type="button" data-nail-scope="3" aria-label="Izquierda, uña 4" aria-pressed="false">4</button>
+                      </div>
+                    </div>
+                    <div class="studio-scope-group" role="group" aria-label="Lado derecho de la foto">
+                      <span>Derecha</span>
+                      <div class="studio-scope-options">
+                        <button type="button" data-nail-scope="4" aria-label="Derecha, uña 1" aria-pressed="false">1</button>
+                        <button type="button" data-nail-scope="5" aria-label="Derecha, uña 2" aria-pressed="false">2</button>
+                        <button type="button" data-nail-scope="6" aria-label="Derecha, uña 3" aria-pressed="false">3</button>
+                        <button type="button" data-nail-scope="7" aria-label="Derecha, uña 4" aria-pressed="false">4</button>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </div>
               <div class="studio-history">
                 <button type="button" class="studio-text-button" data-studio-undo disabled>Deshacer</button>
                 <button type="button" class="studio-text-button" data-studio-reset disabled>Reiniciar</button>
               </div>
             </figcaption>
           </figure>
-          <div class="studio-tools" hidden>
-            <div class="studio-tabs" role="tablist" aria-label="Herramientas de diseño">
-              <button type="button" role="tab" id="studio-color-tab" aria-selected="true" aria-controls="studio-color">Color</button>
-              <button type="button" role="tab" id="studio-shape-tab" aria-selected="false" aria-controls="studio-shape" tabindex="-1">Forma</button>
-              <button type="button" role="tab" id="studio-gem-tab" aria-selected="false" aria-controls="studio-gem" tabindex="-1">Perlitas</button>
-              <button type="button" role="tab" id="studio-brush-tab" aria-selected="false" aria-controls="studio-brush" tabindex="-1">Pincel</button>
-              <button type="button" role="tab" id="studio-letters-tab" aria-selected="false" aria-controls="studio-letters" tabindex="-1">Letras</button>
-            </div>
-            <div class="studio-panel" id="studio-color" role="tabpanel" aria-labelledby="studio-color-tab">
-              <p class="studio-help">Tocá una uña y elegí un color, o pintalas todas juntas.</p>
-              <div class="studio-swatches" role="group" aria-label="Colores de esmalte"></div>
-              <p class="studio-current" data-current-polish>Foto original</p>
-            </div>
-            <div class="studio-panel" id="studio-shape" role="tabpanel" aria-labelledby="studio-shape-tab" hidden>
-              <p class="studio-help">Elegí la forma de la punta.</p>
-              <div class="studio-shapes" role="group" aria-label="Formas de uñas"></div>
-            </div>
-            <div class="studio-panel" id="studio-gem" role="tabpanel" aria-labelledby="studio-gem-tab" hidden>
-              <p class="studio-help">Elegí una perlita y tocá la uña donde la quieras poner.</p>
-              <div class="studio-gems" role="group" aria-label="Tipos de perlitas"></div>
-              <div class="studio-options">
-                <label class="studio-range">
-                  <span>Tamaño</span>
-                  <input type="range" min="6" max="26" value="11" data-gem-size>
-                </label>
-                <button type="button" class="studio-action" data-place-gem>Colocar al centro</button>
-              </div>
-            </div>
-            <div class="studio-panel" id="studio-brush" role="tabpanel" aria-labelledby="studio-brush-tab" hidden>
-              <p class="studio-help">Dibujá directamente sobre la uña con el mouse o el dedo.</p>
-              <div class="studio-options">
-                <label class="studio-color-field">
-                  <input type="color" value="#fff5e6" data-brush-color>
-                  <span>Color del pincel</span>
-                </label>
-                <label class="studio-range">
-                  <span>Grosor</span>
-                  <input type="range" min="1" max="20" value="6" data-brush-size>
-                </label>
-              </div>
-            </div>
-            <div class="studio-panel" id="studio-letters" role="tabpanel" aria-labelledby="studio-letters-tab" hidden>
-              <p class="studio-help">Escribí una inicial o palabra corta y tocá una uña para ponerla.</p>
-              <div class="studio-letter-fields">
-                <label class="studio-input">
-                  <span>Texto</span>
-                  <input class="studio-field" type="text" maxlength="12" placeholder="Ej. Amelie" data-letter-text>
-                </label>
-                <label class="studio-input">
-                  <span>Estilo</span>
-                  <select class="studio-field" data-letter-style>
-                    <option value="editorial">Editorial</option>
-                    <option value="simple">Simple</option>
-                    <option value="cursiva">Cursiva</option>
-                  </select>
-                </label>
-              </div>
-              <div class="studio-options">
-                <label class="studio-color-field">
-                  <input type="color" value="#fff5e6" data-letter-color>
-                  <span>Color</span>
-                </label>
-                <label class="studio-range">
-                  <span>Tamaño</span>
-                  <input type="range" min="16" max="53" value="32" data-letter-size>
-                </label>
-              </div>
-              <button type="button" class="studio-action" data-place-letter disabled>Colocar al centro</button>
-            </div>
+          <div class="studio-palette" hidden>
+            <div class="studio-swatches" role="group" aria-label="Colores de esmalte"></div>
+            <p class="studio-current sr-only" data-current-polish role="status"></p>
           </div>
-          <p class="sr-only" data-studio-status role="status"></p>
         </div>
       </div>
     </section>

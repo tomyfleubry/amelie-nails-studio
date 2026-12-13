@@ -106,13 +106,8 @@ button { cursor: pointer; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 1.5rem 2.5rem; margin-bottom: 2rem; }
 .section-heading h2 { font: clamp(2.6rem, 5.55vw, 5.5rem)/.99 var(--serif); letter-spacing: -.021em; text-wrap: balance; }
 .section-heading p { color: var(--muted); margin-top: .6rem; }
-.filters { display: flex; flex-wrap: wrap; gap: .33rem; align-items: center; }
-.filters button { color: var(--ink); background: transparent; border: 1px solid transparent; border-radius: 99px; min-height: 2.75rem; padding: .28rem .8rem; font-size: .88rem; }
-.filters button[aria-pressed="true"] { border-color: #aebcb1; background: var(--foam); }
-.filters button:hover { border-color: #aebcb1; }
 .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: clamp(1.3rem, 3.7vw, 4.5rem) clamp(1rem, 2.4vw, 2.25rem); }
 .work-card-offset { margin-top: clamp(.6rem, 3vw, 2.5rem); }
-.gallery.is-filtered .work-card-offset { margin-top: 0; }
 .work-image { display: block; overflow: hidden; background: var(--foam); }
 .work-image img { width: 100%; aspect-ratio: 4 / 4.45; object-fit: cover; transition: transform .42s ease; }
 .work-image:hover img { transform: scale(1.035); }
@@ -167,7 +162,6 @@ button { cursor: pointer; }
 @media (max-width: 22rem) {
   .wordmark-detail { display: none; }
   .hero h1 { font-size: 3.8rem; }
-  .filters button { padding-inline: .62rem; }
   .lightbox-caption p { font-size: 1.25rem; }
 }
 @media (prefers-reduced-motion: reduce) {
